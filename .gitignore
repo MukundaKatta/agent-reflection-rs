@@ -1,1 +1,4 @@
 /target
+
+# Libraries should not commit Cargo.lock.
+Cargo.lock
